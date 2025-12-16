@@ -1,0 +1,5 @@
+Interest Saved: 51262.66
+Tenor Reduced: 8 months
+Total Prepayment: 250000.00
+Prepayments (month, amount):
+90, 250000.00
